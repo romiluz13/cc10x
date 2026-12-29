@@ -23,6 +23,8 @@
 
 **Current version:** 12.10.0
 
+**Follow the build:** [X](https://x.com/romiluz01) · [Instagram, in Hebrew](https://www.instagram.com/agentic.eng/)
+
 ---
 
 ## Install
