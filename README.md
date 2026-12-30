@@ -25,6 +25,8 @@
 
 **Follow the build:** [X](https://x.com/romiluz01) · [Instagram, in Hebrew](https://www.instagram.com/agentic.eng/)
 
+**Also by me:** [Mifal](https://github.com/romiluz13/mifal) (Matt Pocock's skills from idea to retro, where a build step closes only with its evidence) · [did-it-lie](https://github.com/romiluz13/did-it-lie) (checks your agent's "tests pass" against the commands that really ran) · [whostarted](https://github.com/romiluz13/whostarted) (shows which coding agent started a process on your Mac)
+
 ---
 
 ## Install
